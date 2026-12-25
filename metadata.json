@@ -1,0 +1,6 @@
+{
+  "name": "SyllabusDesk Academic Management",
+  "description": "AI-powered School Academic Management System for standardised lesson plans, lesson notes, worksheets, question papers, multi-level approvals, and curriculum compliance across CBSE, ICSE, and Cambridge curricula.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
